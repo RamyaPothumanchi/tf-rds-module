@@ -1,0 +1,7 @@
+create_bucket = true
+bucket        = "my-corporate-s3-bucket"
+force_destroy = false
+tags = {
+  Environment = "Production"
+  Owner       = "PlatformTeam"
+}
